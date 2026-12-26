@@ -1,0 +1,78 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600;700;800;900&display=swap');
+
+
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+        font-family: 'Poppins', sans-serif;
+        
+        
+}
+
+body {
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #49504b 0%, #232223 100%);
+}
+.calculator {
+    
+    background:transparent;
+    border-radius: 16px;
+    box-shadow: 0 10px 20px rgba(230, 228, 228, 0.2);
+    padding: 20px;
+    border: 1px solid #e9e6ec;
+    width: 360px;
+    
+}
+.calculator div {
+    display: flex;
+    justify-content: center;
+}
+
+input {
+    width: 100%;
+    height: 60px;
+    border: none;
+    outline: none;
+    padding: 10px;
+    font-size: 40px;
+    text-align: right;
+    background-color: transparent;
+    margin: 0 0 15px 0;
+    cursor: pointer;
+    color: #ffffff;
+    
+}
+input::placeholder {
+    color: #ffffff;
+    opacity: 1;
+}
+   
+
+button {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    border: none;
+    outline: none;
+    background-color: transparent;
+    color: #f4f0f4;
+    font-size: 24px;
+    margin: 10px;
+    cursor: pointer;
+    box-shadow: 0 10px 20px rgba(207, 196, 196, 0.2);
+}
+.equalbutton {
+    background-color: #fe9a03;
+    color: #f1f1ee;
+    box-shadow: 0 10px 20px rgba(255, 255, 255, 0.25);
+}
+.operatorbutton {
+    background-color:  rgba(96, 96, 96, 0.2);
+    color: #fcfc01;
+    box-shadow: 0 10px 20px rgba(255, 255, 255, 0.25);
+}
