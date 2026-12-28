@@ -60,3 +60,26 @@ body{
     box-shadow: 0 0 5px gray;
     cursor: pointer;
 }
+
+.checkbox{
+    display: flex;
+    align-items: center;
+    gap: 2px;
+    color: #666;
+
+}
+
+.generate-btn{
+    width: 100%;
+    padding: 10px;
+    background: rgb(202, 141, 172);
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    font-weight: 700;
+}
+.generate-btn:hover{
+    background: rgb(132, 108, 121);
+}
